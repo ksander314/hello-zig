@@ -1,0 +1,10 @@
+# Zig build artifacts
+.zig-cache/
+zig-out/
+
+# Editor backups
+*~
+*.swp
+
+# Agent shell session data
+.agent-shell/
